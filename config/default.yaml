@@ -1,0 +1,30 @@
+# Default configuration for MJCF Model Composition workflow
+#
+# Override any parameter via command-line arguments to the scripts.
+
+# Simulation settings
+simulation:
+  gravity: [0.0, 0.0, -9.81]
+  timestep: 0.002
+
+# Arm model parameters
+arm:
+  name: "robot_arm"
+  n_links: 3
+  link_length: 0.3
+  link_radius: 0.04
+  joint_type: "hinge"
+  joint_damping: 0.5
+
+# Gripper model parameters
+gripper:
+  name: "gripper"
+  finger_length: 0.1
+  finger_radius: 0.02
+  finger_range: [-0.05, 0.05]
+
+# Export settings
+export:
+  precision: 5
+  output_dir: "output"
+  format: "directory"  # "directory", "zip", or "xml"
